@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Yarra Balcony Seal">
+  <rect width="64" height="64" rx="8" fill="#12171c"/>
+  <path d="M12 42c8-10 32-10 40 0" fill="none" stroke="#8dffc1" stroke-width="4" stroke-linecap="round"/>
+  <path d="M16 28h32v8H16z" fill="#8dffc1"/>
+  <path d="M20 18h24v8H20z" fill="#f3f6f7"/>
+  <circle cx="32" cy="50" r="3" fill="#8dffc1"/>
+</svg>
